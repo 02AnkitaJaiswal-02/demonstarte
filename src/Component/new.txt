@@ -1,0 +1,32 @@
+Question 1: Create a React component that fetches product details from the following API and displays the product name and price on the screen.
+
+API: https://fakestoreapi.com/products
+
+Expected Output:
+- Display all product names.
+- Display the price of each product.
+
+
+Question 2: Add a New User
+Question: Create a React application that displays an Add User button. On clicking the button, send a POST request to the given API to add a new user with the following details. Display the API response in the console and the newly added user on the screen.
+
+User Details:
+{
+  name: "Amit Kumar",
+  email: "amit@gmail.com"
+}
+
+
+API: https://jsonplaceholder.typicode.com/users
+
+
+
+Question 3: User list display karo. Har user ke saath Delete button do. Button click karne par selected user delete karo.
+
+API:
+https://jsonplaceholder.typicode.com/users/3
+
+Expected output:
+- Selected user UI se remove hona chahiye.
+- Baaki users display hone chahiye.
+
